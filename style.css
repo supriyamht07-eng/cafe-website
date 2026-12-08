@@ -55,14 +55,14 @@ img {
     height: auto;
 }
 
-/* Layout Container (Module 2.7 & Module 4.7) */
+/* Layout Container  */
 .container {
     width: 92%;
     max-width: 1100px;
     margin: 0 auto;
 }
 
-/* Sticky Navbar (Module 4.14 & Module 5.2.1 Flexbox) */
+/* Sticky Navbar  */
 .site-header {
     position: sticky;
     top: 0;
@@ -172,7 +172,7 @@ img {
     font-size: 14px;
 }
 
-/* Hero Section (Module 2.7 Z-Pattern & Module 5.2.2 Grid) */
+/* Hero Section  */
 .hero {
     padding: 48px 0;
     background-color: #F0E6D8;
