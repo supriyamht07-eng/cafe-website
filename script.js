@@ -1,6 +1,6 @@
-// Run script after DOM is fully loaded (Module 7.4)
+
 document.addEventListener("DOMContentLoaded", function () {
-    // 1. Mobile Menu Toggle (Module 7.2 & Module 7.3)
+    // 1. Mobile Menu Toggle 
     const menuToggle = document.getElementById("menu-toggle");
     const siteNav = document.getElementById("site-nav");
 
@@ -15,7 +15,7 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 
-    // 2. Menu Category Filter on menu.html (Module 6.6, 7.2, 7.3, 7.4)
+    // 2. Menu Category Filter 
     const filterButtons = document.querySelectorAll(".filter-btn");
     const menuRows = document.querySelectorAll("#menu-table tbody tr");
 
@@ -43,7 +43,7 @@ document.addEventListener("DOMContentLoaded", function () {
         }
     }
 
-    // 3. Interactive Photo Spotlight on gallery.html (Module 6.5, 7.3, 7.5 modular arithmetic)
+    // 3. Interactive Photo Spotlight 
     const spotlightImage = document.getElementById("spotlight-image");
     const spotlightCaption = document.getElementById("spotlight-caption");
     const prevSlideBtn = document.getElementById("prev-slide");
