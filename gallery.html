@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deonagar Cafe House | Gallery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sticky Header and Navigation -->
+    <header class="site-header" id="navbar">
+        <div class="container nav-wrapper">
+            <a href="index.html" class="brand-name">Deonagar Cafe House</a>
+            <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu">Menu</button>
+            <nav class="site-nav" id="site-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="menu.html" class="nav-link">Menu</a></li>
+                    <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Banner -->
+        <section class="page-banner">
+            <div class="container">
+                <h1>Inside Deonagar Cafe House</h1>
+                <p>Take a look at our seating space, ambiance, and cafe favorites in Ratari, Chandrapura.</p>
+            </div>
+        </section>
+
+        <!-- Interactive Photo Spotlight (JavaScript Cycle Controls) -->
+        <section class="section">
+            <div class="container">
+                <div class="spotlight-box">
+                    <img src="./images/cafe.jpeg" alt="Main dining tables and glass entrance at Deonagar Cafe House" id="spotlight-image" class="spotlight-image">
+                    <p id="spotlight-caption" class="spotlight-caption">Dining tables and warm entrance lighting</p>
+                    <div class="spotlight-controls">
+                        <button type="button" class="btn btn-secondary" id="prev-slide">Previous Photo</button>
+                        <button type="button" class="btn btn-primary" id="next-slide">Next Photo</button>
+                    </div>
+                </div>
+
+                <!-- Responsive Photo Grid -->
+                <h2 class="section-title">All Cafe Photos</h2>
+                <div class="gallery-grid">
+                    <div class="card gallery-item">
+                        <img src="./images/cafe.jpeg" alt="Dining tables with chairs, warm lighting, and glass entrance at Deonagar Cafe House" class="gallery-image">
+                        <p class="gallery-caption">Cafe seating area</p>
+                    </div>
+                    <div class="card gallery-item">
+                        <img src="./images/cafetable.jpeg" alt="Close-up of cafe interior" class="gallery-image">
+                        <p class="gallery-caption">Close-up of cafe interior</p>
+                    </div>
+                    <div class="card gallery-item">
+                        <img src="./images/cafezoom.jpeg" alt="Interior seating area" class="gallery-image">
+                        <p class="gallery-caption">Indoor seating area</p>
+                    </div>
+                    <div class="card gallery-item">
+                        <img src="./images/food1.jpeg" alt="Plate of freshly served cafe snacks" class="gallery-image">
+                        <p class="gallery-caption">The owner's favorite dish</p>
+                    </div>
+                    <div class="card gallery-item">
+                        <img src="./images/happycustomer.jpeg" alt="Happy customer enjoying their meal at Deonagar Cafe House" class="gallery-image">
+                        <p class="gallery-caption">Happy customer enjoying their meal</p>
+                    </div>
+                    <div class="card gallery-item">
+                        <img src="./images/cafecorner.jpeg" alt="A cozy corner of the cafe" class="gallery-image">
+                        <p class="gallery-caption">A cozy corner of the cafe</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" id="footer">
+        <div class="container footer-grid">
+            <div>
+                <h3 class="footer-heading">Deonagar Cafe House</h3>
+                <p>Ratari, Dugda, Chandrapura, Bokaro, Jharkhand 828403</p>
+                <p>Phone: <a href="tel:+919111910849">091119 10849</a></p>
+            </div>
+            <div>
+                <h3 class="footer-heading">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="footer-heading">Connect With Us</h3>
+                <ul class="footer-links">
+                    <li><a href="https://www.google.com/maps/place/Deonagar+cafe+house/@23.757843,86.139752,17z/data=!3m1!4b1!4m6!3m5!1s0x39f419003cdde88d:0xcf37f7769074987a!8m2!3d23.757843!4d86.139752!16s%2Fg%2F11zg77wt4r!5m1!1e1?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank">Google Maps Location</a></li>
+                    <li><a href="https://wa.me/919111910849" target="_blank">WhatsApp Chat</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Deonagar Cafe House. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
